@@ -1,5 +1,5 @@
 
-Cybersecurity Engineering student focused on offensive security.
+Cybersecurity Engineer focused on offensive security.
 Red team, Active Directory and web pentesting.
 
 ---
@@ -12,6 +12,7 @@ Red team, Active Directory and web pentesting.
 | Junior Penetration Tester (eJPTv2) | INE Security |
 | Certified Red Team Analyst (CRTA) | CyberWarfare Labs |
 | Certified AD Red Team Specialist (AD-RTS) | CyberWarfare Labs |
+| ISO/IEC 27001:2022 Lead Auditor | CertiProf |
 
 ---
 
