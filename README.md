@@ -1,16 +1,49 @@
-## Hi there 👋
 
-<!--
-**FromTheDevNull/FromTheDevNull** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Engineering student focused on offensive security.
+Red team, Active Directory and web pentesting.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+
+| Certification | Issuer |
+|---------------|--------|
+| Certified Web Explotation Specialist (CWES) | HackTheBox |
+| Junior Penetration Tester (eJPTv2) | INE Security |
+| Certified Red Team Analyst (CRTA) | CyberWarfare Labs |
+| Certified AD Red Team Specialist (AD-RTS) | CyberWarfare Labs |
+
+---
+
+## CTFs
+
+| Platform | Rank | Country |
+|----------|------|---------|
+| HackTheBox | Hacker | #12 CL |
+| TryHackMe | Legend | #24 CL |
+
+---
+
+## Education
+
+- Cybersecurity Engineering, Universidad Mayor
+- Programmer Analyst, INACAP
+
+---
+
+## Interests
+
+Hacking · Programming · Cryptography · Networking · Red Teaming
+
+---
+
+## Stack
+
+```
+Languages     Python · PHP · Java · C · Bash
+Frameworks    Django · Spring
+OS            Ubuntu · Kali · Debian
+Tools         BurpSuite
+```
+
+---
