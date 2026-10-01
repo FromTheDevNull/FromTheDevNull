@@ -42,9 +42,8 @@ Hacking · Programming · Cryptography · Networking · Red Teaming
 
 ```
 Languages     Python · PHP · Java · C · Bash
-Frameworks    Django · Spring
 OS            Ubuntu · Kali · Debian
-Tools         BurpSuite
+Tools         BurpSuite · RustScan · Ffuf · cURL · Ligolo-ng
 ```
 
 ---
