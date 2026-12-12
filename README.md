@@ -1,6 +1,4 @@
-
-Cybersecurity Engineer focused on offensive security.
-Red team, Active Directory and web pentesting.
+Offensive Security Engineer – Founder at XØSEC
 
 ---
 
