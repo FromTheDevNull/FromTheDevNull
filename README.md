@@ -28,20 +28,4 @@ Offensive Security Engineer – Founder at XØSEC
 - Cybersecurity Engineering, Universidad Mayor
 - Programmer Analyst, INACAP
 
----
 
-## Interests
-
-Hacking · Programming · Cryptography · Networking · Red Teaming
-
----
-
-## Stack
-
-```
-Languages     Python · PHP · Java · C · Bash
-OS            Ubuntu · Kali · Debian
-Tools         BurpSuite · RustScan · Ffuf · cURL · Ligolo-ng
-```
-
----
