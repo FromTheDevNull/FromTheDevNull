@@ -1,4 +1,5 @@
 Offensive Security Engineer – Founder at XØSEC
+> I like breaking things
 
 ---
 
